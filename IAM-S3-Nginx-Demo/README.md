@@ -101,9 +101,9 @@ Configure:
 
 Click **Create Bucket**.
 
-```text
-now is a good time to copy the bucket name and edit your IAM policy to reflect the updated bucket name. or create a new policy.
-```
+
+- now is a good time to copy the bucket name and edit your IAM policy to reflect the updated bucket name. or create a new policy.
+
 
 ---
 
