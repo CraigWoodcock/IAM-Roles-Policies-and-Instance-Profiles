@@ -59,6 +59,8 @@ fishing-app-deploy-123456789012
 4. Click **Create policy**.
 5. Select the **JSON** tab.
 6. Replace the default policy with the following:
+  - This policy gives permission to list objects in a bucket and download those objects. 
+  - If permission to upload objects to the bucket is needed, we will need to add a statement with the `s3:PutObject action.
 
 ```json
 {
@@ -86,8 +88,8 @@ fishing-app-deploy-123456789012
 
 > Replace **your-bucket-name** with your actual S3 bucket name.
 
-7. Click **Next**.
-8. Enter the following details:
+1. Click **Next**.
+2. Enter the following details:
 
 | Setting | Value |
 |---------|-------|
