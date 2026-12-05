@@ -40,13 +40,12 @@ Before starting, ensure you have:
 
 - An AWS account with IAM permissions.
 - An existing private S3 bucket.
-- The application JAR uploaded to the bucket.
 - The bucket name available.
 
 Example bucket:
 
 ```text
-fishing-app-deploy-123456789012
+iam-policy-demo-bucket-username123456789
 ```
 
 ---
@@ -57,10 +56,10 @@ fishing-app-deploy-123456789012
 2. Navigate to **IAM**.
 3. Select **Policies**.
 4. Click **Create policy**.
-5. Select the **JSON** tab.
-6. Replace the default policy with the following:
-  - This policy gives permission to list objects in a bucket and download those objects. 
-  - If permission to upload objects to the bucket is needed, we will need to add a statement with the `s3:PutObject action.
+   1. Select the **JSON** tab.
+      - Replace the default policy with the following:
+      - This policy gives permission to list objects in a bucket and download those objects. 
+  If permission to upload objects to the bucket is needed, we will need to add a statement with the `s3:PutObject action.
 
 ```json
 {
@@ -72,7 +71,7 @@ fishing-app-deploy-123456789012
       "Action": [
         "s3:GetObject"
       ],
-      "Resource": "arn:aws:s3:::your-bucket-name/*"
+      "Resource": "arn:aws:s3:::iam-policy-demo-bucket-username123456789/*"
     },
     {
       "Sid": "S3ListBucket",
@@ -80,7 +79,7 @@ fishing-app-deploy-123456789012
       "Action": [
         "s3:ListBucket"
       ],
-      "Resource": "arn:aws:s3:::your-bucket-name"
+      "Resource": "arn:aws:s3:::iam-policy-demo-bucket-username123456789"
     }
   ]
 }
@@ -88,15 +87,15 @@ fishing-app-deploy-123456789012
 
 > Replace **your-bucket-name** with your actual S3 bucket name.
 
-1. Click **Next**.
-2. Enter the following details:
+5. Click **Next**.
+6. Enter the following details:
 
 | Setting | Value |
 |---------|-------|
 | Policy Name | `EC2-S3-ReadOnly` |
 | Description | Read-only access to specified buckets |
 
-9. Click **Create policy**.
+7. Click **Create policy**.
 
 ---
 
