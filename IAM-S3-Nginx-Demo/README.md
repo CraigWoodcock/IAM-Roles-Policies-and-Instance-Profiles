@@ -146,6 +146,8 @@ website/
 # Step 4 - Create the User Data Script
 
 Create the following script.
+ - use the 'copy code to clipboard' icon in the top right of the code box below to ensure you copy all of the code.
+ - paste this into a simple text editor such as Notepad and save it as `userData.sh` or download the file from this repo directory.
 
 ```bash
 #!/bin/bash
