@@ -73,10 +73,7 @@ Before starting you should have:
 
 - An AWS Account.
 - An IAM Role with S3 read permissions.
-- A Security Group allowing:
-  - SSH (22)
-  - HTTP (80)
-- An EC2 Key Pair.
+
 
 This guide assumes you have already completed the IAM Role guide.
 
@@ -200,8 +197,8 @@ Configure:
 |---------|-------|
 | AMI | Ubuntu Server |
 | Instance Type | t3.micro |
-| Security Group | HTTP (80), SSH (22) |
-| Key Pair | Your existing key pair |
+| Security Group | Select existing or create a new one - HTTP (80), SSH (22) |
+| Key Pair | Select existing or create new and download .pem file |
 
 ---
 
